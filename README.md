@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**Gift22-8/Gift22-8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👨‍💻   Sitota Yonas
 
-Here are some ideas to get you started:
+> **Status:** Software Engineering Student  
+> **Tech Stack:** `JavaScript` | `PHP` | `HTML5` | `CSS3` | `Git`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 The Learning Journey
+* 🛠 Building a solid foundation through hands-on development.
+* 📈 Consistently working on logic-based mini-projects.
+* 📖 Exploring both Front-end and Back-end systems.
+
+
+---
+
+### 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/sitota-yonas-18a371375/) | [Email](mailto:sitegifted@gmail.com)
